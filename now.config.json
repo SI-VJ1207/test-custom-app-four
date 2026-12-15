@@ -1,0 +1,12 @@
+{
+    "scope": "global",
+    "scopeId": "67cd9d272bc91b106d22f128f291bf73",
+    "name": "test global scope explorer",
+    "licensing": {
+        "enforceLicense": "none"
+    },
+    "jsLevel": "helsinki_es5",
+    "description": "test global scope explorer",
+    "packageResolverVersion": "2.0.0",
+    "ideCreated": "IDE"
+}
